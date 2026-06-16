@@ -1,7 +1,7 @@
 use async_trait::async_trait;
 use uuid::Uuid;
 
-use crate::common::repository::{BaseRepository, RepositoryResult};
+use crate::common::base_repository::{BaseRepository, RepositoryResult};
 use super::entity::Example;
 
 #[async_trait]

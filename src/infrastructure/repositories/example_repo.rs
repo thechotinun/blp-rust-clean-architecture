@@ -6,7 +6,7 @@ use sea_orm::{
 use std::sync::Arc;
 use uuid::Uuid;
 
-use crate::common::repository::{BaseRepository, RepositoryResult};
+use crate::common::base_repository::{BaseRepository, RepositoryResult};
 use crate::domains::example::entity::Example;
 use crate::domains::example::repository::ExampleRepository;
 use crate::infrastructure::models::example::{self, ActiveModel, Entity as ExampleEntity};
