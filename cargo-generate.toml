@@ -1,7 +1,2 @@
 [template]
 cargo_generate_version = ">=0.19.0"
-
-[placeholders.project-name]
-type = "string"
-prompt = "Project name?"
-regex = "^[a-z][a-z0-9-_]*$"
