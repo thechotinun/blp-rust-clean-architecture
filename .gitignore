@@ -1,4 +1,9 @@
+# Rust
 /target
 /migration/target
 
+# JetBrains IDE
+.idea/
+
+# Env
 .env
