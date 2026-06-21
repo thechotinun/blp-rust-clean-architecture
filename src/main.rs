@@ -1,8 +1,8 @@
-use blp_rust_clean_architecture::domains::example::{
+use {{project-name | snake_case}}::domains::example::{
     handler::routes as example_routes,
     usecase::ExampleUsecaseImpl,
 };
-use blp_rust_clean_architecture::infrastructure::{
+use {{project-name | snake_case}}::infrastructure::{
     configuration::Config,
     database::conn_getting,
     repositories::example_repo::ExampleRepositoryImpl,
